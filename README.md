@@ -3,6 +3,7 @@
 ## Overview
 Audio Classification CNN with PyTorch and Next.js — Developed an end-to-end audio classification system capable of identifying sounds such as dog barks and bird chirps from audio files. Built a convolutional neural network with residual connections (ResNet-style) trained on Mel Spectrogram representations to achieve robust performance on diverse audio inputs. Implemented advanced data augmentation techniques like audio mixing to improve generalization. Designed and deployed an interactive dashboard using Next.js, React, and Tailwind CSS that allows users to upload audio, run real-time inference, and visualize the model’s internal activations. The project demonstrates full-stack integration of deep learning and web technologies, leveraging the T3 stack for a seamless developer and user experience.
 
+Whiteboard here for visual details: https://excalidraw.com/#json=onDFAfatnk3iQlmh4Fwdd,1i7OsItu871UHUmO1G1hrg
 ## Features:
 
 - 🧠 Deep Audio CNN for sound classification
